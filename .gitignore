@@ -1,0 +1,8 @@
+echo "bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+.vscode/
+*.user
+*.suo
+.env" > .gitignore
